@@ -1,6 +1,6 @@
 Superstore Sales Analysis Dashboard
 
-Project Overview
+Project Overview:
 This project focuses on analysing Superstore sales data to identify business trends, evaluate sales performance, and generate insights that can support better business decision-making.
 
 An interactive dashboard was developed to present key business performance indicators through visualisations and interactive filters.
